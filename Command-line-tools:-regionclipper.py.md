@@ -1,5 +1,8 @@
 # regionclipper.py
 
+## Non Standard Python Dependencies
+arcpy, archook
+
 ## Description
 Runs the ArcPy clipping/copying methods, to create sub-region specific spatial inputs
 
