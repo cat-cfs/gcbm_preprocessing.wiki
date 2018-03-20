@@ -1,7 +1,7 @@
 # preprocessorsetup.py
 
 ## Description
-copies external data from network drive into working directory.  Uses the path registry to determine locations of files
+copies external data from network drive into working directory.  Uses the [path registry](https://github.com/cat-miti/gcbm_preprocessing/wiki/Path-Registry) to determine locations of files
 
 ## example command
 _python python ..\preprocessorsetup.py --pathRegistry .\pathRegistry.json_
