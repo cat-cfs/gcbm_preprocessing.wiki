@@ -9,4 +9,4 @@ Uses tilerconfigs to prepare spatial inputs for GCBM.  Uses relative paths, maki
 * transitionRulesOutPath - path where the tiler output "transitionRules.csv" is written
 
 ## example command
-_python ..\runtiler.py --tilerConfig .\01a_pretiled_layers\scenario_A_tilerConfig.json --outputPath .\01b_tiled_layers\SCEN_A_
+_python ..\runtiler.py --tilerConfig .\01a_pretiled_layers\scenario_A_tilerConfig.json --outputPath .\01b_tiled_layers\SCEN_A --transitionRulesOutPath .\01b_tiled_layers\SCEN_A\transition_rules.csv_
