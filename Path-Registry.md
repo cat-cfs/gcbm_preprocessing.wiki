@@ -1,9 +1,12 @@
 # Path Registry
 
-## Description: Stores all paths involved in the preprocessing scripts.  Uses a dependency graph to build up dependent paths, allowing cascading changes to directory structure.
+## Description: 
+
+Stores all paths involved in the preprocessing scripts.  Uses a dependency graph to build up dependent paths, allowing cascading changes to directory structure.
 
 ## Example
-`{
+`
+{
   "Source_External_Spatial_Dir": [ "M:/", "Spatially_explicit", "01_Projects", "17_BC_ON_1ha", "05_working_BC", "00_external_data" ],
   "Working_Dir": [ "C:/", "dev", "Scott", "gcbm_test_dir", "05_working_BC" ],
   "External_Data_Dir": [ "${Working_Dir}", "00_external_data" ],
@@ -36,4 +39,5 @@
   "Future_Dist_Output_Dir": [ "${Pretiled_Disturbances}", "02_future", "outputs" ],
   "RollbackDisturbancesOutput": [ "${Pretiled_Disturbances}", "03_rollback", "rollbackDist.shp" ],
   "MeanAnnualTempPath": [ "${Copied_Environment_Dir}", "NAmerica_MAT_1971_2000.tif" ]
-}`
+}
+`
