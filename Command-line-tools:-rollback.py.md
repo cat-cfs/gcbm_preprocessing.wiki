@@ -1,7 +1,7 @@
 # rollback.py
 
 ## Non Standard Python Dependencies
-arcpy, archook
+arcpy, archook, numpy
 
 ## Description
 Runs ArcPy rollback processes, which creates inventory layers, and disturbance layers for the rollback period.  Produces the rollback tiler configuration.
