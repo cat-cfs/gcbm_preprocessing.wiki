@@ -1,5 +1,8 @@
 # futureprocessor.py
 
+## Non Standard Python Dependencies
+numpy, gdal
+
 ## Description
 Processes future scenarios. Creates future tiler config for each scenario.  The future scenario tiler configs are based on (and require) the historic tiler configuration.
 
