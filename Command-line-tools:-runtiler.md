@@ -1,4 +1,6 @@
 # runtiler.py
+## Non Standard Python Dependencies
+mojadata
 
 ## Description
 Uses tilerconfigs to prepare spatial inputs for GCBM.  Uses relative paths, making tilerconfigs, and pretiled spatial layers packageable.  The tiler configs are generated as outputs of other command line tools in the gcbm_preprocessing package.
