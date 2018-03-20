@@ -1,10 +1,10 @@
 # runtiler.py
 
 ## Description
-Uses tilerconfigs to prepare spatial inputs for GCBM.  Uses relative paths, making tilerconfigs, and pretiled spatial layers packageable
+Uses tilerconfigs to prepare spatial inputs for GCBM.  Uses relative paths, making tilerconfigs, and pretiled spatial layers packageable.  The tiler configs are generated as outputs of other command line tools in the gcbm_preprocessing package.
 
 ## Args
-* [tilerConfig](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Path-Registry) - specifies various input and output paths for the process
+* tilerConfig - specifies various input and output paths for the process
 * outputPath - directory where GCBM tiled layers will be written
 * transitionRulesOutPath - path where the tiler output "transitionRules.csv" is written
 
