@@ -1,4 +1,4 @@
-Steps the current integration test case:
+Steps to run the current integration test case:
 1. Check out the gcbm_preprocessing "cleanup" branch
 2. find the integration directory, all required configuration files are here
 3. customize integration\pathRegistry.json set the "Working_Dir" variable to point at a directory of your choosing.  With these scripts this should be a totally empty directory.
