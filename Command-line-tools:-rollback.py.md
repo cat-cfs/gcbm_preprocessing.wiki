@@ -10,9 +10,9 @@ Args
 * subRegionNames - optional comma delimited string specifying subregion names to process
 
 ## example command
-python ..\rollback.py --pathRegistry .\pathRegistry.json --preprocessorConfig .\preprocessorConfig.json --subRegionConfig .\subRegions.json --subRegionNames "Arrow, Boundary"_
+_python ..\rollback.py --pathRegistry .\pathRegistry.json --preprocessorConfig .\preprocessorConfig.json --subRegionConfig .\subRegions.json --subRegionNames "Arrow, Boundary"_
 
-This command will create fishnetted, and gridded copies for the sub-regions specified
+This command roll back the inventory based on the configuration items provided, and produce the tiler output for the rollback portion of a simulation.
 
 ## possible development tasks:
 * integrate work from outside contracts
