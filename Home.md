@@ -18,10 +18,8 @@ Development Status
   * [Region Gridder](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-regiongridder.py): working for BC Test case
   * [Rollback](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-rollback.py): working for BC Test case
   * [Historic Processor](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-historicprocessor.py): working for BC Test case
-  * [Run tiler](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-runtiler): in progress
-  * [Future processor](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-futureprocessor.py): in progress
+  * [Run tiler](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-runtiler): working
+  * [Future processor](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-futureprocessor.py): working
+  * recliner2GCBM.py in progress
+  * configure_gcbm.py in progress 
 
-
-Looking ahead:
-* Re-package code used to run Recliner2GCBM
-* Re-package code used to generate GCBM input
