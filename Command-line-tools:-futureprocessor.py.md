@@ -11,6 +11,7 @@ Processes future scenarios. Creates future [tiler config](https://github.com/cat
 * [futureConfig](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Future-Config) - configuration for future scenarios
 * [subRegionConfig](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Subregion-Config) - sub region specific data
 * subRegionNames - optional comma delimited string specifying subregion names to process. Names are defined in subregion config
+* runtiler - optional argument whose presence indicates to run the tiler immediately after processing each scenario
 
 ## example command
 _python ..\futureprocessor.py --pathRegistry .\pathRegistry.json --futureConfig .\futureConfig.json --subRegionConfig .\subRegions.json --subRegionNames "Arrow,Boundary"_
