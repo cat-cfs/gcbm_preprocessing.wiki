@@ -4,7 +4,7 @@
 numpy, gdal
 
 ## Description
-Processes future scenarios. Creates future tiler config for each scenario.  The future scenario tiler configs are based on (and require) the historic tiler configuration.
+Processes future scenarios. Creates future [tiler config](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-runtiler) for each scenario.  The future scenario tiler configs are based on (and require) the historic tiler configuration.
 
 ## Args
 * [pathRegistry](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Path-Registry) - specifies various input and output paths for the process
