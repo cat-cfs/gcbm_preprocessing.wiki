@@ -7,6 +7,7 @@
   * [Historic Processor](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-historicprocessor.py)
   * [Future processor](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-futureprocessor.py)
   * [Run Tiler](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-runtiler)
+  * [Recliner2GCBM](https://github.com/cat-miti/gcbm_preprocessing/wiki/recliner2GCBM.py)
 * Configuration
   * [Path registry](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Path-Registry)
   * [Region Clipper Config](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Region-Clipper-Config)
