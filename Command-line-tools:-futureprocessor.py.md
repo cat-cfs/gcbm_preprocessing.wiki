@@ -8,7 +8,7 @@ Processes future scenarios. Creates future tiler config for each scenario.  The 
 
 ## Args
 * [pathRegistry](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Path-Registry) - specifies various input and output paths for the process
-* futureConfig - configuration for future scenarios
+* [futureConfig](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Future-Config) - configuration for future scenarios
 * [subRegionConfig](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Subregion-Config) - sub region specific data
 * subRegionNames - optional comma delimited string specifying subregion names to process. Names are defined in subregion config
 
