@@ -1,6 +1,6 @@
 * [Home](https://github.com/cat-miti/gcbm_preprocessing/wiki)
 * Command Line Tools
-  * [Preprocessor Setup](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-preprocessorsetup.py)
+  * [Preprocessor Setup](../Preprocessor-Setup)
   * [Region Clipper](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-regionclipper.py)
   * [Region Gridder](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-regiongridder.py)
   * [Rollback](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-rollback.py)
