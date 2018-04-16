@@ -10,16 +10,13 @@ Steps to run the current integration test case:
    * historic runs the historic slashburn process, creates the historic tiler config
 5. at the end of the process you should have a pre-tiled layers directory that looks like this:
 
-![result](https://user-images.githubusercontent.com/8421121/37684729-3222f8da-2c4e-11e8-9f84-1754f245d2a8.png)
-
-
 Development Status
-  * [Region Clipper](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-regionclipper.py): working for BC Test case
-  * [Region Gridder](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-regiongridder.py): working for BC Test case
-  * [Rollback](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-rollback.py): working for BC Test case
-  * [Historic Processor](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-historicprocessor.py): working for BC Test case
-  * [Run tiler](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-runtiler): working
-  * [Future processor](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-futureprocessor.py): working
+  * [Region Clipper](Region-Clipper): working for BC Test case
+  * [Region Gridder](Region-Gridder): working for BC Test case
+  * [Rollback](Rollback): working for BC Test case
+  * [Historic Processor](Historic Processor): working for BC Test case
+  * [Run tiler](Runtiler): working
+  * [Future processor](Future-processor): working
   * recliner2GCBM.py in progress
   * configure_gcbm.py in progress 
 
