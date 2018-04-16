@@ -1,10 +1,13 @@
 # rollback.py
 
 ## Non Standard Python Dependencies
-arcpy, archook, numpy
+* [pgdata](https://github.com/smnorris/pgdata)
+* psycopg2
+* gdal
+* numpy
 
 ## Description
-Runs ArcPy rollback processes, which creates inventory layers, and disturbance layers for the rollback period.  Produces the rollback tiler configuration.
+Runs PostGIS rollback processes, which creates inventory layers, and disturbance layers for the rollback period.  Produces the rollback tiler configuration.
 
 ## Args
 * [pathRegistry](Path-Registry) - specifies various input and output paths for the process
@@ -18,5 +21,4 @@ _python ..\rollback.py --pathRegistry .\pathRegistry.json --preprocessorConfig .
 This command roll back the inventory based on the configuration items provided, and produce the tiler output for the rollback portion of a simulation.
 
 ## possible development tasks:
-* integrate work from outside contracts
-* multiprocess
+* integrate with [historic](Historic-Processor) tool

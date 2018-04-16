@@ -1,4 +1,4 @@
-* [Development Status](https://github.com/cat-miti/gcbm_preprocessing/wiki)
+* [Development Status](../Development-Status)
 * [Software Setup](../softare-setup)
 * Command Line Tools
   * [Preprocessor Setup](../Preprocessor-Setup)

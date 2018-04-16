@@ -1,10 +1,12 @@
 # regiongridder.py
 
 ## Non Standard Python Dependencies
-arcpy, archook
+* [pgdata](https://github.com/smnorris/pgdata)
+* psycopg2
+* gdal
 
 ## Description
-Runs the fishnet and grid inventory using PostGis.
+Creates and loads spatial data into postgis database, runs fishnetting/grid procedure in postgis
 
 ## Args
 * [pathRegistry](Path-Registry) - specifies various input and output paths for the process
@@ -15,8 +17,4 @@ Runs the fishnet and grid inventory using PostGis.
 ## example command
 _python ..\regiongridder.py --pathRegistry .\pathRegistry.json --preprocessorConfig .\preprocessorConfig.json --subRegionConfig .\subRegions.json --subRegionNames "Boundary"_
 
-This command will create fishnetted, and gridded copies for the sub-regions specified
-
-## possible development tasks:
-* integrate work from outside contracts
-* multiprocess
+This command will create fishnetted, and gridded data (in a postGis database)

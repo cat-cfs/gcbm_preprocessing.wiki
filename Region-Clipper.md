@@ -15,3 +15,5 @@ Runs the ArcPy clipping/copying methods, to create sub-region specific spatial i
 ## Example Command
 _python ..\regionclipper.py --pathRegistry .\pathRegistry.json --regionClipperConfig .\regionClipperConfig.json --subRegionConfig .\subRegions.json --subRegionNames "Boundary"_
 
+## possible development tasks:
+* de-arc (options, including PostGIS, and R are under review )
