@@ -4,7 +4,7 @@
 arcpy, archook
 
 ## Description
-Runs the fishnet and grid inventory ArcPy processes.  
+Runs the fishnet and grid inventory using PostGis.
 
 ## Args
 * [pathRegistry](Path-Registry) - specifies various input and output paths for the process

@@ -1,3 +1,5 @@
+# Development Status
+
 Steps to run the current integration test case:
 1. Check out the gcbm_preprocessing "cleanup" branch
 2. find the integration directory, all required configuration files are here
@@ -14,7 +16,7 @@ Development Status
   * [Region Clipper](Region-Clipper): working for BC Test case
   * [Region Gridder](Region-Gridder): working for BC Test case
   * [Rollback](Rollback): working for BC Test case
-  * [Historic Processor](Historic Processor): working for BC Test case
+  * [Historic Processor](Historic-Processor): working for BC Test case
   * [Run tiler](Runtiler): working
   * [Future processor](Future-processor): working
   * recliner2GCBM.py in progress
