@@ -1,5 +1,8 @@
 # recliner2GCBM.py
 
+_this command line tool works, but will likely change soon_
+
+
 ## Non Standard Python Dependencies
 none
 
