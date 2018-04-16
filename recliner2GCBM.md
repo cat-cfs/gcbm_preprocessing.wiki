@@ -8,12 +8,12 @@ none
 * Archive Index database
 
 ## Description
-Generates GCBM input database for each scenario specified in the [futureConfig](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Future-Config)
+Generates GCBM input database for each scenario specified in the [futureConfig](Future-Config)
 
 ## Args
-* [pathRegistry](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Path-Registry) - specifies various input and output paths for the process
-* [futureConfig](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Future-Config) - configuration for future scenarios
-* [subRegionConfig](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Subregion-Config) - sub region specific data
+* [pathRegistry](Path-Registry) - specifies various input and output paths for the process
+* [futureConfig](Future-Config) - configuration for future scenarios
+* [subRegionConfig](Subregion-Config) - sub region specific data
 * subRegionNames - optional comma delimited string specifying subregion names to process. Names are defined in subregion config
 
 ## example command

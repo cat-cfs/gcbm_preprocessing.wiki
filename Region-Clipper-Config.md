@@ -4,7 +4,7 @@
 
 Contains parameters, and file paths that are applicable to **ALL** sub-regions only.  This configuration references the path registry, and items that are of the form "${x}" (for example "${Clipped_Inventory_Path}") are drawn from the path registry.
 
-The objective of this configuration is to store **all** user defined variables and paths that are applicable to the [regionclipper](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-regionclipper.py) command line tool.
+The objective of this configuration is to store **all** user defined variables and paths that are applicable to the [regionclipper](Region-Clipper) command line tool.
 
 
 ## Example
