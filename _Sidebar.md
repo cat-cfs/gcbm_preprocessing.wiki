@@ -1,5 +1,5 @@
 * [Development Status](Development-Status)
-* [Software Setup](softare-setup)
+* [Software Setup](software-setup)
 * Command Line Tools
   * [Preprocessor Setup](Preprocessor-Setup)
   * [Region Clipper](Region-Clipper)
