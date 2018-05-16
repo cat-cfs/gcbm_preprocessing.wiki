@@ -8,8 +8,8 @@
   * [Rollback](Rollback)
   * [Historic Processor](Historic-Processor)
   * [Future processor](Future-Processor)
-  * [Run Tiler](Runtiler)
-  * [Recliner2GCBM](recliner2GCBM)
+  * [GCBM Input](GCBM-Input)
+  * [Run GCBM](Run-GCBM)
 * Configuration
   * [Path registry](Path-Registry)
   * [Region Clipper Config](Region-Clipper-Config)
