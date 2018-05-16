@@ -26,12 +26,9 @@ Steps to run the current integration test case:
 ## Ongoing and future Development Work
   * documentation (this wiki) 
   * de-arc [Region Clipper](Region-Clipper)
-  * amalgamate GCBM config/recliner2GCBM and possibly other GCBM related input preparation scripts into a single command line tool
   * set up script version numbers
   * use [Postgres Password file](https://www.postgresql.org/docs/current/static/libpq-pgpass.html) rather than current working dir method
-  * integrate with mitigation tools (master batch) 
   * review [Historic Processor](Historic-Processor) it may be possible to unify rollback/historic to avoid code duplication
   * review configs after integration of postGis work. There may be orphaned/redundant items
-  * decouple tilerconfig from other tools if possible
-  * build the rest of the BC configs 
+  * decouple tilerconfig from other tools if possible 
   * build other project configs (Ontario etc.) and ensure they work 
