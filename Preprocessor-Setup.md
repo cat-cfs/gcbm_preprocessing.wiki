@@ -4,11 +4,11 @@
 none
 
 ## Description
-Prepares workings directory by copying in external data and tools from network drive.  Uses the [path registry](https://github.com/cat-miti/gcbm_preprocessing/wiki/Configuration:-Path-Registry) to determine locations of files
+Prepares workings directory by copying in external data and tools from network drive.  Uses the [path registry](Path-Registry) to determine locations of files
 
 ## Args
 * [pathRegistry](Path-Registry) - specifies various input and output paths for the process
-* [subRegionConfig](Subregion-Config) - sub region specific data]
+* [subRegionConfig](Subregion-Config) - sub region specific data
 * subRegionNames - optional comma delimited string specifying subregion names to process. Names are defined in subregion config
 * flags - optional flag whose presence indicates to prepare specified inputs:
   * spatial - copy all external spatial data to the working directory

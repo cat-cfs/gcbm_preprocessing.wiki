@@ -21,4 +21,4 @@ _python ..\rollback.py --pathRegistry .\pathRegistry.json --preprocessorConfig .
 This command roll back the inventory based on the configuration items provided, and produce the tiler output for the rollback portion of a simulation.
 
 ## possible development tasks:
-* integrate with [historic](Historic-Processor) tool
+* amalgamte with [historic](Historic-Processor) tool

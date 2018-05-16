@@ -10,9 +10,6 @@ The objective of this configuration is to store **all** user defined variables a
 ## Example
 
     {
-      "Base_Raster_Dir": "${Future_Dist_Input_Dir}",
-      "Raster_Output_Dir": "${Future_Dist_Output_Dir}",
-      "TilerConfigInputPath": "${HistoricTilerConfigPath}",
       "Start_Year": 2015,
       "End_Year": 2070,
       "Disturbance_Types": [
@@ -31,19 +28,21 @@ The objective of this configuration is to store **all** user defined variables a
       ],
       "Scenarios": [
         {
-          "Name": "base",
+          "Name": "SCEN_Base",
+          "SHAScenarioName": "Base",
           "Activity_Start_Year": -1,
           "Slashburn_Percent": 50,
           "Slashburn_Activity_Percent": 50,
           "Harvest_Activity_Percent": 50,
           "CBM_Disturbance_Type_Map": {
             "fire": "Wild Fires",
-            "harvest": "BASE CC",
+            "harvest": "Base CC",
             "slashburn": "SlashBurning"
           }
         },
         {
-          "Name": "A",
+          "Name": "SCEN_A",
+          "SHAScenarioName": "More",
           "Activity_Start_Year": -1,
           "Slashburn_Percent": 51,
           "Slashburn_Activity_Percent": 50,
