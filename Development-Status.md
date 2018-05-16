@@ -10,8 +10,9 @@ Steps to run the current integration test case:
    * regiongridder grids the subregion's spatial data
    * rollback creates the inventory and rollback disturbances.  Creates the rollback tiler config
    * historic runs the historic slashburn process, creates the historic tiler config
-   * recliner2GCBM, GCBM config tools generate runnable GCBM input
-5. at the end of these processes you should have 1 or more runnable GCBM projects
+   * gcbm input tools generate runnable GCBM input
+   * run gcbm tool runs gcbm scenarios
+5. at the end of these processes you should have GCBM results
 
 ## Command Line Tools Development Status
   * [Region Clipper](Region-Clipper): working, but based on Arc/ArcPy so new development is likely soon
@@ -20,8 +21,8 @@ Steps to run the current integration test case:
   * [Historic Processor](Historic-Processor): working, PostGis functionality is integrated
   * [Run tiler](Runtiler): working, stable
   * [Future processor](Future-processor): working, requires review
-  * [recliner2GCBM](recliner2GCBM) working, command line interface will likely change soon
-  * [GCBM Config](Update-gcbm-config) working, command line interface will likely change soon
+  * [GCBM Input](GCBM-Input): working
+  * [Run GCBM](Run GCBM) working
 
 ## Ongoing and future Development Work
   * documentation (this wiki) 
