@@ -2,9 +2,9 @@
 
 ## Description
 
-Contains future projection parameters, and file paths that are applicable to ALL sub-regions only.  This configuration references the path registry, and items that are of the form "${x}" (for example "${Future_Dist_Input_Dir}") are drawn from the path registry.
+Contains future projection parameters, and file paths that are applicable to ALL sub-regions only.
 
-The objective of this configuration is to store **all** user defined variables and paths that are applicable to the [futureprocessor](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-futureprocessor.py) command line tool.
+The objective of this configuration is to store **all** user defined variables that are applicable to the [futureprocessor](Future-Processor) command line tool.
 
 
 ## Example
