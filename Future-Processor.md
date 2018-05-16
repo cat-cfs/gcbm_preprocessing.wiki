@@ -5,7 +5,7 @@
 * gdal
 
 ## Description
-Processes future scenarios. Creates future [tiler config](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-runtiler) for each scenario.  The future scenario tiler configs are based on (and require) the historic tiler configuration. Optionally launches the tiler for each scenario processed.
+Processes future scenarios. Creates future [tiler config](https://github.com/cat-miti/gcbm_preprocessing/wiki/Command-line-tools:-runtiler) for each scenario.  The future scenario tiler configs are based on (and require) the historic tiler configuration.
 
 ## Args
 * [pathRegistry](Path-Registry) - specifies various input and output paths for the process

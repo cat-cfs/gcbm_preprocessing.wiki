@@ -1,10 +1,14 @@
 # gcbminput.py
 ## Non Standard Python Dependencies
-mojadata, recliner2GCBM, simplejson
+mojadata, simplejson
+
+## Non Python Dependencies
+recliner2GCBM
 
 ## Description
 Creates GCBM input using the spatial outputs of the other preprocessor scripts, and aspatial inputs.
-GCBM Inputs created
+
+## GCBM Inputs created:
 * tiled layers (using mojadata)
 * gcbm input database (using recliner2GCBM)
 * gcbm configuration (uses a gcbm template file)
@@ -17,7 +21,7 @@ GCBM Inputs created
 * subRegionNames - optional comma delimited string specifying subregion names to process. Names are defined in subregion config
 * tiler - optional argument whose presence indicates to run the tiler immediately after processing each scenario
 * recliner2gcbm - optional argument whose presence indicates to prepare gcbm input database
-* gcbmconfig - optional argument whose presence indicates to 
+* gcbmconfig - optional argument whose presence indicates to prepare gcbm config
 
 ## example command
-_python ..\runtiler.py --tilerConfig .\01a_pretiled_layers\scenario_A_tilerConfig.json --outputPath .\01b_tiled_layers\SCEN_A --transitionRulesOutPath .\01b_tiled_layers\SCEN_A\transition_rules.csv_
+_python ..\gcbminput.py --pathRegistry .\pathRegistry.json --preprocessorConfig .\preprocessorConfig.json  --futureConfig .\futureConfig.json --subRegionConfig .\subRegionConfig.json --tiler --recliner2gcbm --gcbmconfig_
